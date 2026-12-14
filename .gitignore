@@ -53,3 +53,12 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# Generated simulation results
+*.rds
+*.RDS
+NoTrun_Piece_*.txt
+Cox_Piece_*.txt
+
+# macOS system files
+.DS_Store
